@@ -117,6 +117,8 @@ The system generates a professional PDF containing:
 - ⚙️ **Configuration** — Configuration options
 
 ---
+| ![Object Detection 1](readData/Screenshot 2026-04-03 100724.png) | ![Object Detection 2](readData/Screenshot 2026-04-03 100748.png) |
+---
 
 ## 🧰 Tech Stack
 

@@ -1,3 +1,6 @@
+![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge&logo=ai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-Code-orange?style=for-the-badge&logo=anthropic&logoColor=white)
+![Stars](https://img.shields.io/github/stars/HarshuPandhare/yolov8-opencv-computer-vision-system)
 # 🤖 AI Codebase Understanding System
 
 A multi-agent AI system that analyzes GitHub repositories and automatically generates comprehensive developer documentation, exported as a professional PDF.
